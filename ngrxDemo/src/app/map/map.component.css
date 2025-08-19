@@ -1,0 +1,150 @@
+.map {
+  width: 194vh;
+  height: 100vh;
+}
+
+.input-container {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  width: 330px;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0.9;
+}
+
+.input-box {
+  margin-top: 10px;
+  margin-left: 0px;
+}
+
+.input-box label {
+  margin-left: 20px;
+  font-size: large;
+}
+
+::ng-deep .mapboxgl-ctrl-geocoder.mapboxgl-ctrl input {
+  width: 220px;
+  height: 22px;
+}
+
+::ng-deep .mapboxgl-ctrl-geocoder.mapboxgl-ctrl button {
+  margin-left: 18px;
+  margin-top: 5px;
+}
+
+.location-btn {
+  margin-top: 10px;
+  margin-left: 15px;
+  background: linear-gradient(45deg, #cccccc, #bbbbbb);
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease-in-out;
+}
+
+.location-btn:hover {
+  background: linear-gradient(45deg, #bbbbbb, #cccccc);
+}
+
+.search-btn {
+  margin-left: 15px;
+  background: linear-gradient(45deg, #bbbbbb, #cccccc);
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease-in-out;
+}
+
+.search-btn:hover {
+  background: linear-gradient(45deg, #cccccc, #bbbbbb);
+}
+
+.input-container label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-container input {
+  width: 200px;
+  padding: 8px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  width: 300px;
+}
+
+.mode {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.mode .selected {
+  background-color: rgb(96, 190, 221);
+}
+
+.driving {
+  margin-left: 40px;
+}
+
+.driving-btn:hover {
+  background-color: rgb(96, 190, 221);
+  cursor: pointer;
+}
+
+.cycling-btn:hover {
+  background-color: rgb(96, 190, 221);
+  cursor: pointer;
+}
+
+.walking {
+  margin-right: 40px;
+}
+
+.walking-btn:hover {
+  background-color: rgb(96, 190, 221);
+  cursor: pointer;
+}
+
+#instructions {
+  position: absolute;
+  margin: 490px 0px 10px 10px;
+  width: 310px;
+  top: 0;
+  bottom: 0;
+  padding: 20px;
+  background-color: rgb(255, 255, 255);
+  overflow-y: scroll;
+  font-family: sans-serif;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  opacity: 0.9;
+}
+
+.map-style {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  bottom: 0;
+  margin-left: 650px;
+}
+
+.img img {
+  height: 85px;
+  width: 140px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+.img button {
+  margin-left: 100px;
+}

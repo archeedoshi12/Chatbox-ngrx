@@ -1,0 +1,84 @@
+<div class="body">
+  <div id="map" class="map match-parent"></div>
+  <div class="input-container">
+    <div class="input-box" id="source-container">
+      <label for="source">source:</label>
+    </div>
+    <div class="input-box" id="destination-container">
+      <label for="destination">destination:</label>
+    </div>
+    <br />
+    <button class="search-btn" (click)="findRoute()">Search</button><br /><br />
+    <button class="location-btn" (click)="getUserLocation()">
+      Current Location
+    </button>
+    <br />
+    <br />
+    <div class="mode">
+      <div class="driving">
+        <button
+          mat-icon-button
+          class="driving-btn"
+          (click)="setMode('driving')"
+          [ngClass]="{ selected: selectMode === 'driving' }"
+        >
+          <mat-icon>directions_car</mat-icon>
+        </button>
+        <h5>{{ drivingTotalDistance / 1000 | number : "1.1-2" }} km.</h5>
+        <h5>{{ drivingTotalDuration / 60 | number : "1.1-2" }} Min.</h5>
+      </div>
+      <div class="cycling">
+        <button
+          mat-icon-button
+          class="cycling-btn"
+          (click)="setMode('cycling')"
+          [ngClass]="{ selected: selectMode === 'cycling' }"
+        >
+          <mat-icon>directions_bike</mat-icon>
+        </button>
+        <h5>{{ cyclingTotalDistance / 1000 | number : "1.1-2" }} km.</h5>
+        <h5>{{ cyclingTotalDuration / 60 | number : "1.1-2" }} Min.</h5>
+      </div>
+      <div class="walking">
+        <button
+          mat-icon-button
+          class="walking-btn"
+          (click)="setMode('walking')"
+          [ngClass]="{ selected: selectMode === 'walking' }"
+        >
+          <mat-icon>directions_walk</mat-icon>
+        </button>
+        <h5>{{ walkingTotalDistance / 1000 | number : "1.1-2" }} km.</h5>
+        <h5>{{ walkingTotalDuration / 60 | number : "1.1-2" }} Min.</h5>
+      </div>
+    </div>
+  </div>
+  <div id="instructions" [hidden]="hideBox"></div>
+  <div class="map-style" id="menu">
+    <div class="img">
+      <button mat-icon-button id="satellite-streets-v12">
+        <img src="../../assets/Mapbox Satellite Streets.png" alt="" />
+      </button>
+    </div>
+    <div class="img">
+      <button mat-icon-button id="dark-v11">
+        <img src="../../assets/hero image - dark.png" alt="" />
+      </button>
+    </div>
+    <div class="img">
+      <button mat-icon-button id="light-v11">
+        <img src="../../assets/Mapbox-Light.png" alt="" />
+      </button>
+    </div>
+    <div class="img">
+      <button mat-icon-button id="streets-v12">
+        <img src="../../assets/hero image - streets.png" alt="" />
+      </button>
+    </div>
+    <div class="img">
+      <button mat-icon-button id="outdoors-v12">
+        <img src="../../assets/hero image - outdoors.png" alt="" />
+      </button>
+    </div>
+  </div>
+</div>
